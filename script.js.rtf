@@ -1,0 +1,21 @@
+{\rtf1\fbidis\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Segoe UI;}{\f1\fnil Segoe UI;}}
+{\colortbl ;\red0\green0\blue0;}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\tx720\cf1\f0\fs38 // Opens the love note\par
+function openNote()\{\par
+  document.querySelector('.envelope').style.display='none';\par
+  document.getElementById('message').classList.remove('hidden');\par
+\}\par
+\par
+// Hearts animation on finale page\par
+if(document.querySelector('.hearts'))\{\par
+  setInterval(() => \{\par
+    const heart = document.createElement('div');\par
+    heart.classList.add('heart');\par
+    heart.style.left = Math.random() * 100 + 'vw';\par
+    heart.style.background = ['#ff1493','#ff66b2','#ffb6c1','#ff69b4','#ff1493'][Math.floor(Math.random()*5)];\par
+    document.querySelector('.hearts').appendChild(heart);\par
+    setTimeout(() => heart.remove(), 5000);\par
+  \}, 300);\par
+\}\f1\lang8192\par
+}
